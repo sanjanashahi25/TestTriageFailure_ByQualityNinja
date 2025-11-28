@@ -1,0 +1,31 @@
+🚀 Starting Unified Triage + One-Click Flow...
+
+🚀 Running full triage pipeline...
+🧠 Training data analyzed. Found categories: [ 'Unknown' ]
+✅ Triage output written to: ./src/data/triage_output.jsonl
+📊 Correlated Defects Summary:
+   Total Correlated: 15 / 15 (100.0%)
+Triage Summary: {
+  total: 15,
+  byCategory: {
+    'Data Freshness Breach': 1,
+    'Data Integrity Issue': 4,
+    'Integration Timeout': 2,
+    'Authentication Failure': 2,
+    'Assertion Failure': 2,
+    'Configuration Error': 3,
+    'External Dependency Failure': 1
+  },
+  byModule: {
+    'Analytics & Reporting': 3,
+    'Order Management': 1,
+    'Notifications & Messaging': 3,
+    'User Accounts & Auth': 2,
+    'Payment Gateway': 1,
+    'Customer Support & Returns': 1,
+    'Promotions & Discounts': 1,
+    'Inventory & Stock Control': 1,
+    'Shipping & Logistics': 1,
+    'Product Catalog': 1
+  }
+}

@@ -1,0 +1,3 @@
+{"defect_id": "D-1001", "error_pattern": "OAuth flow completed but user not authorized", "summary": "Legacy OAuth token bug in Promotions module", "resolution": "Fixed in v2.5.1", "fixed_date": "2025-08-10"}
+{"defect_id": "D-1002", "error_pattern": "Feature flag misconfigured for environment", "summary": "Flag sync issue between PreProd and QA", "resolution": "Config sync cron updated", "fixed_date": "2025-08-08"}
+{"defect_id": "D-1003", "error_pattern": "Mismatched schema caused invalid record", "summary": "DB schema drift during migration", "resolution": "Migration script corrected", "fixed_date": "2025-08-15"}

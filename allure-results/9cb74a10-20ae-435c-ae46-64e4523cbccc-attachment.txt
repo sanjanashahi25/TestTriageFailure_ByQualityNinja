@@ -1,0 +1,59 @@
+❌ SLACK_WEBHOOK_URL missing in .env
+❌ EMAIL_TO missing in .env
+❌ Slack send failed: TypeError: Invalid URL
+    at new URL (node:internal/url:828:25)
+    at dispatchHttpRequest (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/adapters/http.js:407:20)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/adapters/http.js:255:5
+    at new Promise (<anonymous>)
+    at wrapAsync (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/adapters/http.js:235:10)
+    at http (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/adapters/http.js:313:10)
+    at Axios.dispatchRequest (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/core/dispatchRequest.js:51:10)
+    at Axios._request (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/core/Axios.js:185:33)
+    at Axios.request (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/core/Axios.js:40:25)
+    at Axios.httpMethod [as post] (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/core/Axios.js:224:19)
+    at wrap.post (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/helpers/bind.js:12:15)
+    at SlackNotifier.sendSummary (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/utils/slackNotifier.ts:26:19)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/tests/triage.spec.ts:32:23
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:310:9
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/testInfo.js:305:11
+    at TimeoutManager.withRunnable (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/testInfo.js:303:7)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:308:7
+    at WorkerMain._runTest (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:283:5)
+    at WorkerMain.runTestGroup (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:198:11)
+    at process.<anonymous> (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/common/process.js:65:22)
+    at Axios.request (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/axios/lib/core/Axios.js:45:41)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at SlackNotifier.sendSummary (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/utils/slackNotifier.ts:26:7)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/tests/triage.spec.ts:32:3
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:310:9
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/testInfo.js:305:11
+    at TimeoutManager.withRunnable (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/testInfo.js:303:7)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:308:7
+    at WorkerMain._runTest (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:283:5)
+    at WorkerMain.runTestGroup (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/worker/workerMain.js:198:11)
+    at process.<anonymous> (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/playwright/lib/common/process.js:65:22) {
+  code: 'ERR_INVALID_URL',
+  input: ''
+}
+❌ Email send failed: Error: Missing credentials for "PLAIN"
+    at SMTPConnection._formatError (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:809:19)
+    at SMTPConnection.login (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:454:38)
+    at /Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-transport/index.js:272:32
+    at SMTPConnection.<anonymous> (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:215:17)
+    at Object.onceWrapper (node:events:622:28)
+    at SMTPConnection.emit (node:events:508:28)
+    at SMTPConnection._actionEHLO (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:1371:14)
+    at SMTPConnection._processResponse (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:993:20)
+    at SMTPConnection._onData (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:774:14)
+    at TLSSocket.SMTPConnection._onSocketData (/Users/sanjanakumari/Downloads/TestTriageFailure_ByQualityNinja/node_modules/nodemailer/lib/smtp-connection/index.js:195:44)
+    at TLSSocket.emit (node:events:508:28)
+    at addChunk (node:internal/streams/readable:559:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:510:3)
+    at TLSSocket.Readable.push (node:internal/streams/readable:390:5)
+    at TLSWrap.onStreamRead (node:internal/stream_base_commons:189:23) {
+  code: 'EAUTH',
+  command: 'API'
+}

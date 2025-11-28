@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3841","🧩 End-to-End Triage with One-Click Automation","","Fri Nov 21 08:20:31 IST 2025","passed","Fri Nov 21 08:20:35 IST 2025","","tests/triage.spec.ts","",""
